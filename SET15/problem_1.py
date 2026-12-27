@@ -1,0 +1,7 @@
+#Write a Python program to demonstrate the pass statement inside a loop.
+
+for i in range(1, 6):
+    if i == 3:
+        pass
+    print(i, end=" ")
+print()
